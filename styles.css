@@ -112,6 +112,22 @@ button:hover {
   filter: brightness(1.07);
 }
 
+.card--game .play-link {
+  display: inline-block;
+  margin-top: 0.2rem;
+  text-decoration: none;
+  border: 1px solid #7b0f0b;
+  background: linear-gradient(180deg, #dd180f, #aa0f09);
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+}
+
+.card--game .play-link:hover {
+  filter: brightness(1.07);
+}
+
 .status {
   margin: 0.5rem 0 0;
   color: var(--accent-2);

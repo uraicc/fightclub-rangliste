@@ -4,7 +4,7 @@ Mini-Webseite in HTML/CSS/JavaScript zur Berechnung und Anzeige einer Rangliste 
 
 ## Features
 
-- Liest Battle-Daten aus `../fightclub_matches.csv`
+- Liest Battle-Daten aus `fightclub_matches.csv`
 - Berechnet automatisch die Rangliste
   - Sieg = 3 Punkte
   - Unentschieden = 1 Punkt
@@ -13,13 +13,15 @@ Mini-Webseite in HTML/CSS/JavaScript zur Berechnung und Anzeige einer Rangliste 
   - `Rangliste`
   - `Alle Battles`
 - Dunkles Design im Fightclub-Stil
+- `Punchline Pit` (`game.html`): kleines Browserspiel mit allen Namen aus der CSV. Alle stehen gleichzeitig im Pit, Punchlines schubsen, der letzte im Kreis holt 3 Punkte. Die Pit-Saison bleibt im Browser, die Karrierepunkte kommen aus der CSV.
 
 ## Projektstruktur
 
 - `index.html` - Seitenstruktur
 - `styles.css` - Design/Styling
 - `app.js` - CSV-Parsing, Berechnung, Rendering
-- `../fightclub_matches.csv` - Datenquelle
+- `game.html`, `game.css`, `game.js` - Punchline Pit
+- `fightclub_matches.csv` - Datenquelle
 
 ## CSV-Format
 
@@ -48,7 +50,8 @@ python -m http.server 8080
 
 Dann im Browser:
 
-- `http://127.0.0.1:8080/fightclub-mini-web/`
+- `http://127.0.0.1:8080/fightclub-rangliste/`
+- Spiel: `http://127.0.0.1:8080/fightclub-rangliste/game.html`
 
 
 
