@@ -1,0 +1,279 @@
+.hero--compact {
+  min-height: 0;
+}
+
+.hero__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.hero__links {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  padding-bottom: 0.3rem;
+}
+
+.link-quiet {
+  color: var(--accent-2);
+  font-weight: 600;
+}
+
+.pit-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.85fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.stage-card {
+  padding-bottom: 0.8rem;
+}
+
+.hud[hidden],
+.count[hidden],
+.screen[hidden] {
+  display: none !important;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.6rem;
+  min-height: 1.6rem;
+}
+
+.hud strong {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.3rem;
+  color: var(--accent-2);
+  min-width: 3.2rem;
+}
+
+#hudStatus {
+  flex: 1;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.meter {
+  width: 92px;
+  height: 10px;
+  border-radius: 999px;
+  background: #0c0c0c;
+  border: 1px solid #333;
+  overflow: hidden;
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #aa0f09, var(--accent-2));
+}
+
+.stage-wrap {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #2a2a2a;
+  background: #050505;
+}
+
+#stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.count {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: clamp(4rem, 12vw, 7rem);
+  font-weight: 800;
+  color: var(--accent-2);
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.7rem;
+}
+
+.screen[hidden] {
+  display: none;
+}
+
+.screen h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.screen p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+.roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.45rem;
+}
+
+.mc {
+  text-align: left;
+  background: rgba(16, 16, 16, 0.92);
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.mc small {
+  display: block;
+  color: var(--muted);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.mc strong {
+  display: block;
+}
+
+.mc.is-selected {
+  border-color: var(--accent-2);
+  box-shadow: inset 0 0 0 1px var(--accent-2);
+}
+
+.screen__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.announcer {
+  min-height: 2.6em;
+  margin: 0.7rem 0 0.2rem;
+  color: var(--accent-2);
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.touch {
+  display: none;
+  margin-top: 0.7rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.stick {
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  border: 1px solid #333;
+  background: radial-gradient(circle, #1b1b1b, #0c0c0c);
+  position: relative;
+  touch-action: none;
+}
+
+.stick__knob {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #e8e8e8;
+  position: absolute;
+  left: 35px;
+  top: 35px;
+}
+
+.touch__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.touch__actions button {
+  min-width: 92px;
+  min-height: 64px;
+}
+
+#specialBtn {
+  background: linear-gradient(180deg, #3a3120, #221c10);
+  border-color: #8a6a22;
+  color: var(--accent-2);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+  filter: none;
+}
+
+.season-card table {
+  min-width: 0;
+  font-size: 0.92rem;
+}
+
+td.pts {
+  color: var(--accent-2);
+  font-weight: 700;
+}
+
+tr.is-you td {
+  background: rgba(225, 6, 0, 0.12);
+}
+
+.log {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.log li {
+  border-top: 1px solid var(--line);
+  padding: 0.45rem 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.log li:first-child {
+  color: var(--text);
+}
+
+@media (max-width: 900px) {
+  .pit-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (pointer: coarse), (max-width: 800px) {
+  .touch {
+    display: flex;
+  }
+
+  .hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .count {
+    text-shadow: none;
+  }
+}
